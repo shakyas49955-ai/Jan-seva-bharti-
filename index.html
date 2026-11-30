@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAN SEVA BHARTI</title>
+<style>
+body{margin:0;font-family:Arial;background:#f1f5fb;color:#222}
+header{background:#103c70;color:white;padding:22px;text-align:center}
+header h1{margin:0;font-size:27px}
+nav{background:#ed8b22;padding:13px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold}
+.hero{background:#dcecff;padding:35px 15px;text-align:center}
+.hero h2{color:#103c70;font-size:27px}
+.container{padding:15px}
+.card{background:white;padding:18px;margin:15px 0;border-radius:10px;box-shadow:0 2px 8px #ddd}
+button{background:#ed8b22;color:white;border:0;padding:12px 20px;border-radius:6px;font-weight:bold}
+input,select{width:95%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:5px}
+h2{color:#103c70}
+footer{background:#103c70;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>JAN SEVA BHARTI</h1>
+<p>जन सेवा भर्ती पोर्टल</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#bharti">Latest Bharti</a>
+<a href="#apply">Apply Online</a>
+<a href="#result">Result</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>आपके रोजगार की नई शुरुआत</h2>
+<p>सरकारी एवं प्राइवेट भर्ती की जानकारी एक जगह</p>
+<button onclick="location.href='#bharti'">भर्ती देखें</button>
+</section>
+
+<div class="container">
+
+<section id="bharti">
+<h2>Latest Bharti</h2>
+<div class="card">
+<h3>नई भर्ती जल्द आ रही है</h3>
+<p>भर्ती की जानकारी और नोटिफिकेशन यहाँ प्रकाशित होंगे।</p>
+</div>
+</section>
+
+<section id="apply" class="card">
+<h2>Online Apply Form</h2>
+<form onsubmit="event.preventDefault();alert('यह डेमो फॉर्म है। आवेदन अभी सर्वर पर जमा नहीं होता।')">
+<input placeholder="पूरा नाम" required>
+<input placeholder="मोबाइल नंबर" type="tel" required>
+<input placeholder="ईमेल">
+<input placeholder="जिला" required>
+<select required>
+<option value="">भर्ती चुनें</option>
+<option>नई भर्ती</option>
+</select>
+<p>आवेदन सहायता शुल्क: ₹200</p>
+<button type="submit">Apply Now</button>
+</form>
+</section>
+
+<section id="result" class="card">
+<h2>Admit Card & Result</h2>
+<p>जल्द अपडेट किया जाएगा।</p>
+</section>
+
+</div>
+
+<footer>
+<p>JAN SEVA BHARTI</p>
+<p>यह एक निजी भर्ती सूचना पोर्टल है, सरकारी वेबसाइट नहीं।</p>
+</footer>
+
+</body>
+  </html>
